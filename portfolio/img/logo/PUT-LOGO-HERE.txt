@@ -1,0 +1,4 @@
+Taruh logo di folder ini:
+- utm.png  (Universitas Trunojoyo Madura)
+- ma.png   (MA Matholiul Anwar)
+- mts.png  (MTs Putra Putri Simo)

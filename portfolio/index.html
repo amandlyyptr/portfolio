@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amanda Aulia Putri — Portfolio</title>
+<meta name="description" content="Portfolio of Amanda Aulia Putri — Information Systems student at Universitas Trunojoyo Madura. Business Analysis, Data Analysis, System Analysis, Web Development." />
+<meta property="og:title" content="Amanda Aulia Putri — Portfolio" />
+<meta property="og:description" content="Business Analysis • Data Analysis • System Analysis • Web Development" />
+<meta name="theme-color" content="#12040a" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='28' fill='%238c1426'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>A</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="loader" id="loader"><div class="loader-mark">A<span>.</span></div></div>
+
+<div class="curtain" id="curtain">
+  <div class="valance"></div>
+  <div class="panel left"></div>
+  <div class="panel right"></div>
+  <div class="curtain-text"><span data-k="curtain.welcome">Welcome</span><b>Portfolio Amanda Aulia Putri</b></div>
+  <button class="skip" id="skip" data-ic="skip"><span data-k="skip">Skip</span></button>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<canvas id="bg"></canvas>
+<div class="aurora"><i></i><i></i><i></i></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">amanda<span>.</span></a>
+  <nav class="links" id="links">
+    <a href="#home" data-k="nav.home">Home</a>
+    <a href="#about" data-k="nav.about">About</a>
+    <a href="#skills" data-k="nav.skills">Skills</a>
+    <a href="#projects" data-k="nav.projects">Projects</a>
+    <a href="#experience" data-k="nav.exp">Experience</a>
+    <a href="#research" data-k="nav.research">Research & IPR</a>
+    <a href="#certs" data-k="nav.certs">Certificates</a>
+    <a href="#contact" data-k="nav.contact">Contact</a>
+    <!-- penunjuk tab: kursor semangka -->
+    <span class="melon" id="melon" aria-hidden="true">
+      <svg viewBox="0 0 24 28" width="26" height="30">
+        <path d="M3 2 3 22 8.4 17.2 12 25.5 15.4 24 11.8 16 19 16Z" fill="#ef3e55" stroke="#2e9e44" stroke-width="2.4" stroke-linejoin="round"/>
+        <ellipse cx="6" cy="8" rx="1" ry="1.5" fill="#1b0509"/><ellipse cx="6.6" cy="12.6" rx="1" ry="1.5" fill="#1b0509"/><ellipse cx="11" cy="14.2" rx="1" ry="1.4" fill="#1b0509" transform="rotate(-40 11 14.2)"/>
+      </svg>
+    </span>
+  </nav>
+  <button class="lang" id="langBtn" data-l="en" aria-label="Switch language / Ganti bahasa"><span>EN</span><span>ID</span></button>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <h1 class="hero-title">
+      <span class="line"><span data-k="hero.hi">Hi, I'm</span></span>
+      <span class="line"><span class="grad">Amanda Aulia Putri</span></span>
+    </h1>
+    <p class="hero-sub reveal" data-k="hero.sub">Information Systems student at the Faculty of Engineering, Universitas Trunojoyo Madura. Turning problems into solutions through analysis, data, and technology.</p>
+    <div class="cta reveal">
+      <a href="#projects" class="btn magnetic" data-k="hero.cta1">View Projects</a>
+      <a href="#contact" class="btn btn-ghost magnetic" data-k="hero.cta2">Contact Me</a>
+    </div>
+    <div class="socials reveal">
+      <a class="soc" href="https://github.com/amandlyyptr" target="_blank" rel="noopener" aria-label="GitHub" data-ic="github"></a>
+      <a class="soc" href="https://instagram.com/amandaulia.p" target="_blank" rel="noopener" aria-label="Instagram" data-ic="instagram"></a>
+      <a class="soc" href="https://www.linkedin.com/in/amanda-aulia-putri/" target="_blank" rel="noopener" aria-label="LinkedIn" data-ic="linkedin"></a>
+      <a class="soc" href="mailto:amandaaulia867@gmail.com" aria-label="Email" data-ic="mail"></a>
+    </div>
+
+  </div>
+  <div class="hero-photo reveal">
+    <div class="ph-ring"></div>
+    <div class="ph-ring r2"></div>
+    <div class="ph-reveal"><div class="ph-frame" id="wiggle" title="Click me!">
+      <img src="img/foto.jpg" alt="Photo of Amanda Aulia Putri" onerror="this.style.display='none';this.parentElement.classList.add('empty')" />
+      <span class="ph-initial">A</span>
+    </div></div>
+    <span class="float-badge b1" data-ic="chart"> Data</span>
+    <span class="float-badge b2" data-ic="globe"> Web</span>
+    <span class="float-badge b3" data-ic="search"> Analysis</span>
+    <span class="float-badge b4" data-ic="wifi"> IoT</span>
+    <span class="bubble" data-k="hero.bubble">Hi! I'm Amanda</span>
+    <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">★</span><span class="spark s4">✦</span>
+  </div>
+  <div class="scroll-hint"><span></span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="sec-head reveal"><span class="idx">01</span><h2 data-k="about.title">About Me</h2></div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p class="lead" data-k="about.lead">Hello, I'm <b>Amanda Aulia Putri</b>, an Information Systems student at Universitas Trunojoyo Madura. To me, every project is a chance to understand a problem and turn an idea into a solution people can actually use.</p>
+      <h3 class="mini" data-k="about.interests">Interests</h3>
+      <ul class="interest">
+        <li><div><b>Business Analysis</b><span data-k="int1.d">Understanding business needs and turning them into solutions.</span></div></li>
+        <li><div><b>Data Analysis</b><span data-k="int2.d">Processing and visualizing data into insights.</span></div></li>
+        <li><div><b>System Analysis</b><span data-k="int3.d">Designing systems that fit users' needs.</span></div></li>
+        <li><div><b>Web Development</b><span data-k="int4.d">Building websites and apps that are ready to use.</span></div></li>
+      </ul>
+    </div>
+    <div class="about-side">
+      <div class="card tilt reveal">
+        <h3 data-ic="cap"><span data-k="edu.title">Education</span></h3>
+        <ul class="timeline">
+          <li><div class="edu-logo" data-i="UTM"><img src="img/logo/utm.png" alt="Universitas Trunojoyo Madura logo" onerror="this.remove()" /></div><div class="edu-txt"><b>Universitas Trunojoyo Madura</b><span data-k="edu.utm.d">Bachelor of Information Systems — Faculty of Engineering</span><em data-k="edu.utm.y">2023 – Present</em></div></li>
+          <li><div class="edu-logo" data-i="MA"><img src="img/logo/ma.png" alt="MA Matholi'ul Anwar logo" onerror="this.remove()" /></div><div class="edu-txt"><b>MA Matholi'ul Anwar</b><span data-k="edu.ma.d">Science Track — Information Technology</span><em>2020 – 2023</em></div></li>
+          <li><div class="edu-logo" data-i="MTs"><img src="img/logo/mts.png" alt="MTs Putra Putri Simo logo" onerror="this.remove()" /></div><div class="edu-txt"><b>MTs Putra Putri Simo</b><em>2017 – 2020</em></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="sec-head reveal"><span class="idx">02</span><h2 data-k="skills.title">Skills</h2></div>
+  <div class="marquee reveal"><div class="track" id="marquee"></div></div>
+  <div class="skills-grid" id="skillsGrid"></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="sec-head reveal"><span class="idx">03</span><h2 data-k="projects.title">Projects</h2></div>
+  <div class="filters reveal" id="filters"></div>
+  <div class="projects-grid" id="projectsGrid"></div>
+  <p class="more reveal" data-k="projects.more">Full project details & repositories are available on <a href="https://github.com/amandlyyptr" target="_blank" rel="noopener">github.com/amandlyyptr ↗</a></p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="sec-head reveal"><span class="idx">04</span><h2 data-k="exp.title">Experience</h2></div>
+  <div class="exp-grid">
+    <div class="card tilt reveal">
+      <span class="tag" data-k="exp.tag">Internship · 1 month</span>
+      <h3>Web Development / IT Intern</h3>
+      <p class="org" data-k="exp.org">Lamongan Regency Education Office</p>
+      <p data-k="exp.p">Helped redesign the website of one division of the Lamongan Regency Education Office — the <b>PAUD Division</b> — and developed it through to completion.</p>
+      <p class="proj" data-k="exp.proj">Project: PAUD Division Website Redesign</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH & HKI -->
+<section id="research" class="section">
+  <div class="sec-head reveal"><span class="idx">05</span><h2 data-k="res.title">Research & IPR</h2></div>
+  <div class="card big tilt reveal">
+    <span class="tag" data-ic="book"><span data-k="res.tag">Journal Publication · Published</span></span>
+    <h3>Peramalan Penjualan Es Pisang Ijo Terhadap Biaya Produksi dengan Regresi Linear: Studi Kasus UMKM Naum</h3>
+    <div class="meta">
+      <span data-k="res.journal">Journal: <b>JGK (Jurnal Guru Kita)</b></span>
+      <span data-k="res.vol">Vol. 10 · Issue 3</span>
+      <span data-k="res.pages">Pp. 1209–1220</span>
+      <span data-k="res.date">June 30, 2026</span>
+    </div>
+    <a class="btn btn-sm" href="https://doi.org/10.24114/jgk.v10.i3.73423" target="_blank" rel="noopener">DOI: 10.24114/jgk.v10.i3.73423 ↗</a>
+  </div>
+  <div class="hki-grid">
+    <div class="card tilt reveal">
+      <span class="tag" data-ic="award"><span data-k="hki1.tag">IPR · Artwork · 2026</span></span>
+      <h3 data-k="hki1.t">"COOGIL" Packaging Label Design</h3>
+      <p data-k="hki1.d">Visual identity for an organic growing-media product based on cocopeat and cocofiber made from coconut husk.</p>
+      <p class="proj" data-k="hki1.no">Registration No.: 001367185 · Creator #2</p>
+      <div class="doc-actions"><a class="btn btn-sm" data-ic="file" href="docs/sertifikat-hki-coogil.pdf" target="_blank" rel="noopener"><span data-k="hki.view">View IPR</span></a><a class="btn btn-sm btn-ghost" data-ic="download" href="docs/sertifikat-hki-coogil.pdf" download><span data-k="hki.dl">Download PDF</span></a></div>
+    </div>
+    <div class="card tilt reveal">
+      <span class="tag" data-ic="award"><span data-k="hki2.tag">IPR · Computer Program · 2026</span></span>
+      <h3>Aqua Pond Indicator and Control Prototype</h3>
+      <p data-k="hki2.d">Pond indicator and control prototype for integrated aquaculture systems.</p>
+      <p class="proj" data-k="hki2.no">Registration No.: 001439327 · Creator #5</p>
+      <div class="doc-actions"><a class="btn btn-sm" data-ic="file" href="docs/surat-ciptaan-aqua-pond-iot.pdf" target="_blank" rel="noopener"><span data-k="hki.view">View IPR</span></a><a class="btn btn-sm btn-ghost" data-ic="download" href="docs/surat-ciptaan-aqua-pond-iot.pdf" download><span data-k="hki.dl">Download PDF</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs" class="section">
+  <div class="sec-head reveal"><span class="idx">06</span><h2 data-k="certs.title">Certifications & Training</h2></div>
+  <div class="certs-grid" id="certsGrid"></div>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <h2 class="reveal" data-k="foot.title">Let's collaborate<span class="grad">.</span></h2>
+  <p class="reveal" data-k="foot.p">Reach me through any of the channels below.</p>
+  <div class="contact-grid">
+    <a class="contact-card reveal" href="https://instagram.com/amandaulia.p" target="_blank" rel="noopener">
+      <span class="ci ig" data-ic="instagram"></span><div><b>Instagram</b><span>@amandaulia.p</span></div>
+    </a>
+    <a class="contact-card reveal" href="mailto:amandaaulia867@gmail.com">
+      <span class="ci" data-ic="mail"></span><div><b>Email</b><span>amandaaulia867@gmail.com</span></div>
+    </a>
+    <a class="contact-card reveal" href="https://www.linkedin.com/in/amanda-aulia-putri/" target="_blank" rel="noopener">
+      <span class="ci" data-ic="linkedin"></span><div><b>LinkedIn</b><span>Amanda Aulia Putri</span></div>
+    </a>
+    <a class="contact-card reveal" href="https://github.com/amandlyyptr" target="_blank" rel="noopener">
+      <span class="ci" data-ic="github"></span><div><b>GitHub</b><span>amandlyyptr</span></div>
+    </a>
+  </div>
+  <small>© <span id="year"></span> amandaulia.p</small>
+</footer>
+
+<!-- TIRAI PENUTUP (muncul saat sampai di bawah) -->
+<div class="curtain-end" id="curtainEnd" aria-hidden="true">
+  <div class="ce-panel left"></div>
+  <div class="ce-panel right"></div>
+  <div class="ce-valance"></div>
+  <div class="end-content">
+    <h2 data-k="end.thanks">Thank you for visiting</h2>
+    <p>Amanda Aulia Putri · <span data-k="end.sub">See you soon!</span></p>
+    <div class="socials">
+      <a class="soc" href="https://github.com/amandlyyptr" target="_blank" rel="noopener" aria-label="GitHub" data-ic="github"></a>
+      <a class="soc" href="https://instagram.com/amandaulia.p" target="_blank" rel="noopener" aria-label="Instagram" data-ic="instagram"></a>
+      <a class="soc" href="https://www.linkedin.com/in/amanda-aulia-putri/" target="_blank" rel="noopener" aria-label="LinkedIn" data-ic="linkedin"></a>
+      <a class="soc" href="mailto:amandaaulia867@gmail.com" aria-label="Email" data-ic="mail"></a>
+    </div>
+    <div class="end-btns">
+      <button class="btn magnetic" id="endTop" data-k="end.top">Back to top</button>
+      <button class="btn btn-ghost" id="endStay" data-k="end.stay">Stay here</button>
+    </div>
+  </div>
+</div>
+
+<button class="autobtn" id="autoBtn"></button>
+<script src="icons.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
